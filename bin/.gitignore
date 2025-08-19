@@ -1,0 +1,14 @@
+# Ignore compiled Java class files
+*.class
+
+# Ignore Eclipse project settings
+.project
+.classpath
+.settings/
+
+# Ignore the bin folder (where Eclipse stores compiled classes)
+bin/
+
+# Optional: ignore log or temp files
+*.log
+*.tmp
